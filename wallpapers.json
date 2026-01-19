@@ -1,0 +1,31 @@
+{
+  "categories": [
+    {
+      "name": "Anime",
+      "images": [
+        "https://i.ibb.co/ABC123/wall1.jpg",
+        "https://i.ibb.co/DEF456/wall2.jpg",
+        "https://i.ibb.co/GHI789/wall3.jpg"
+      ]
+    },
+    {
+      "name": "Nature",
+      "images": [
+        "https://i.ibb.co/JKL012/nature1.jpg",
+        "https://i.ibb.co/MNO345/nature2.jpg"
+      ]
+    },
+    {
+      "name": "Jeux",
+      "images": [
+        "https://i.ibb.co/PQR678/jeu1.jpg"
+      ]
+    },
+    {
+      "name": "Abstrait",
+      "images": [
+        "https://i.ibb.co/STU901/abstrait1.jpg"
+      ]
+    }
+  ]
+}
